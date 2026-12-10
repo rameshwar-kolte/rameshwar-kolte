@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi, I'm Rameshwar Kolte 👋
 
-<!--
-**rameshwar-kolte/rameshwar-kolte** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Research Scientist | Biotechnology | Precision Oncology | Genomics
 
-Here are some ideas to get you started:
+I am a Biotechnology professional working in precision oncology research, with interests in circulating tumor cells (CTCs), cancer genomics, molecular diagnostics and computational biology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work combines experimental laboratory techniques with an interest in research data analysis and digital solutions for laboratory workflows.
+
+## 🔬 Technical Skills
+
+- CTC Isolation and Characterization
+- Mammalian Cell Culture
+- Immunostaining and Fluorescence Microscopy
+- Whole Genome Amplification (WGA)
+- PCR and NGS Library Preparation
+- Genomics and Molecular Biology
+- Molecular Docking and Simulation
+- Antimicrobial Peptide Research
+
+## 🧬 Research Interests
+
+- Precision Oncology
+- Liquid Biopsy and CTC Biology
+- Cancer Genomics
+- Molecular Diagnostics
+- Next-Generation Sequencing
+- Bioinformatics and NGS Data Analysis
+- Translational Cancer Research
+
+## 💻 Computational Interests
+
+Currently expanding my knowledge of:
+- Bioinformatics
+- NGS Data Analysis
+- Python
+- Research Data Management
+- Computational Biology
+
+## 🚀 Projects
+
+**1Cell R&D Centralized Portal**
+
+A web-based application designed to organize R&D laboratory workflows, CTC management, image analysis, library preparation and research project tracking.
+
+**Technologies:** Python, FastAPI, React, SQLite, SQLAlchemy.
+
+*Source code maintained in a private repository.*
+
+## 🎓 Education
+
+**Integrated M.Sc. in Biotechnology**  
+Savitribai Phule Pune University
+
+## 🤝 Connect With Me
+
+- GitHub: [@rameshwar-kolte](https://github.com/rameshwar-kolte)
+
+---
+
+*Interested in connecting experimental biotechnology, precision medicine and computational research.*
